@@ -1,6 +1,6 @@
 cask "grid" do
-  version "1.2.1"
-  sha256 "d60520183805b14798d2ba55fd1d23460f033b5025a8cbd50d9984d30bc03773"
+  version "1.2.2"
+  sha256 "a918f5a2a81b44260b1d6f603821e2efecf312a00aa1043c1da74dc46792b1ee"
 
   url "https://github.com/pom11/Grid/releases/download/v#{version}/Grid.dmg"
   name "Grid"

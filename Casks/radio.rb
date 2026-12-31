@@ -1,6 +1,6 @@
 cask "radio" do
-  version "4.5.7"
-  sha256 "4880706466f17ea208ad62ed2f95660f23a96cff9c04a717646a5da5b170fa18"
+  version "4.5.8"
+  sha256 "bb9319d3503657ee65e672f83ddf6382c92756b87d72f0df402b72eddc1607c9"
 
   url "https://github.com/pom11/Radio/releases/download/v#{version}/Radio.dmg"
   name "Radio"
